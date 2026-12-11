@@ -1,0 +1,24 @@
+{
+  "movies_input": 9742,
+  "movies_missing": {
+    "movieId": 0,
+    "title": 0,
+    "genres": 0
+  },
+  "ratings_input": 100836,
+  "ratings_missing": {
+    "userId": 0,
+    "movieId": 0,
+    "rating": 0,
+    "timestamp": 0
+  },
+  "invalid_movies": 0,
+  "duplicate_movies": 0,
+  "invalid_ratings": 0,
+  "duplicate_ratings": 0,
+  "orphan_ratings": 0,
+  "clean_ratings": 100836,
+  "catalog_movies": 9742,
+  "rated_movies": 9724,
+  "users": 610
+}

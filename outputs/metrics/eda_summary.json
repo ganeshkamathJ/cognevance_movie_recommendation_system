@@ -1,0 +1,13 @@
+{
+  "mean_rating": 3.501556983616962,
+  "most_common_rating": 4.0,
+  "most_rated_movie": "Forrest Gump (1994)",
+  "most_rated_count": 329,
+  "highest_rated_movie": "Shawshank Redemption, The (1994)",
+  "largest_genre": "Drama",
+  "largest_genre_count": 4361,
+  "median_user_ratings": 70.5,
+  "matrix_sparsity": 0.9830317267467884,
+  "first_year": 1996,
+  "last_year": 2018
+}

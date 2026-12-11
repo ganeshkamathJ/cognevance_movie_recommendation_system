@@ -1,0 +1,45 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+
+# VS Code settings
+.vscode/
+
+# Dataset files
+data/*.csv
+# Credentials and local caches
+.env.*
+*.pem
+*.key
+credentials.json
+.streamlit/secrets.toml
+.aws/
+*.tmp
+*.log
+.cache/
+
+# Reproducible local data and model components
+data/*.zip
+models/*.npz
+outputs/*.pkl
+outputs/*.png
+outputs/recommendation_examples.csv
+
+# Local project notes and superseded screenshots
+/AGENTS.md
+/docs/IMPLEMENTATION_PLAN.md
+/docs/PROGRESS.md
+/docs/HANDOFF.md
+/docs/VIVA_PREPARATION.md
+/reports/Untitled-1.txt
+/outputs/screenshots/home.png
+/outputs/screenshots/recommendations.png
