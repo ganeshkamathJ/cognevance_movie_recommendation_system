@@ -57,7 +57,7 @@ st.sidebar.caption("MovieLens Latest Small · Cognevance Technologies")
 
 if page == "About":
     st.title("About Movie Recommendation Engine")
-    st.write("Ganesh Kamath built Movie Recommendation Engine as a Level 1 AI and ML internship project for Cognevance Technologies.")
+    st.write("Ganesh Kamath J built Movie Recommendation Engine as a Level 1 AI and ML internship project for Cognevance Technologies.")
     st.subheader("How it works")
     st.code("MovieLens CSVs → Python validation → user–movie matrix → cosine similarity → Streamlit", language=None)
     st.write("Python, Pandas, NumPy, scikit-learn, Matplotlib and Streamlit power the project.")

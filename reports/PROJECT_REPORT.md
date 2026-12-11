@@ -1,7 +1,7 @@
 # Movie Recommendation Engine
 ## Personalized Movie Recommendation System
 
-Ganesh Kamath · Cognevance Technologies · Level 1 AI and ML Internship
+Ganesh Kamath J · Cognevance Technologies · Level 1 AI and ML Internship
 
 ### Abstract
 

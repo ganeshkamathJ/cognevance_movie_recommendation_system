@@ -44,4 +44,4 @@ Validation selected 10 neighbours. Rating errors use the ratings each model coul
 - `tests/` contains unit tests and a Streamlit smoke test.
 - `reports/` contains the project report.
 
-Ganesh Kamath
+Ganesh Kamath J
