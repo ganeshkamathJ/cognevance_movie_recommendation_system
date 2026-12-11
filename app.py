@@ -1,4 +1,4 @@
-"""Movie Recommendation Engine Streamlit application."""
+"""Movie Recommendation System Streamlit application."""
 import json
 
 import pandas as pd
@@ -8,7 +8,7 @@ from src.config import CHARTS, DATA, METRICS, MODEL
 from src.preprocessing import movie_stats
 from src.recommender import Recommender
 
-st.set_page_config(page_title="Movie Recommendation Engine", page_icon=":clapper:", layout="wide")
+st.set_page_config(page_title="Movie Recommendation System", page_icon=":clapper:", layout="wide")
 st.markdown(
     "<style>.block-container{max-width:1200px;padding-top:2.5rem}"
     "[data-testid=stMetric]{background:#1a1929;border:1px solid #323049;"
@@ -50,14 +50,14 @@ def show_chart(name, area=st):
         area.info("Build the project to generate this chart.")
 
 
-st.sidebar.title("Movie Recommendation Engine")
+st.sidebar.title("Movie Recommendation System")
 page = st.sidebar.radio("Explore", ["Home", "Personalized Recommendations", "Popular Movies",
                                    "Analytics Dashboard", "Model Performance", "About"])
 st.sidebar.caption("MovieLens Latest Small · Cognevance Technologies")
 
 if page == "About":
-    st.title("About Movie Recommendation Engine")
-    st.write("Ganesh Kamath J built Movie Recommendation Engine as a Level 1 AI and ML internship project for Cognevance Technologies.")
+    st.title("About Movie Recommendation System")
+    st.write("Ganesh Kamath J built Movie Recommendation System as a Level 1 AI and ML internship project for Cognevance Technologies.")
     st.subheader("How it works")
     st.code("MovieLens CSVs → Python validation → user–movie matrix → cosine similarity → Streamlit", language=None)
     st.write("Python, Pandas, NumPy, scikit-learn, Matplotlib and Streamlit power the project.")
@@ -68,7 +68,7 @@ if page == "About":
 
 quality_path = METRICS / "data_quality.json"
 if not quality_path.is_file():
-    st.title("Movie Recommendation Engine")
+    st.title("Movie Recommendation System")
     st.info("Prepare the project files with `python -m src.train`, then refresh this page.")
     st.stop()
 summary = load_summary(quality_path.stat().st_mtime_ns)
@@ -109,7 +109,7 @@ if page == "Home":
 
 elif page == "Personalized Recommendations":
     st.title(page)
-    st.write("Movie Recommendation Engine scores unseen titles using ratings from viewers with similar histories.")
+    st.write("Movie Recommendation System scores unseen titles using ratings from viewers with similar histories.")
     if not MODEL.is_file():
         st.error("The serving model is missing. Run `python -m src.train` and refresh.")
         st.stop()

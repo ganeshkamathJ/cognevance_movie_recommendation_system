@@ -1,4 +1,4 @@
-# Movie Recommendation Engine
+# Movie Recommendation System
 
 A Streamlit app that recommends movies from MovieLens ratings. This project was created for the Cognevance Technologies Level 1 AI and ML internship.
 

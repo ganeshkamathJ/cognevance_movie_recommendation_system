@@ -1,15 +1,15 @@
-# Movie Recommendation Engine
+# Movie Recommendation System
 ## Personalized Movie Recommendation System
 
 Ganesh Kamath J · Cognevance Technologies · Level 1 AI and ML Internship
 
 ### Abstract
 
-Movie Recommendation Engine suggests unseen movies based on preferences expressed by similar MovieLens users. The project validates 100,836 ratings, explores catalog and viewer activity, evaluates a user-based collaborative filter against movie means, and serves recommendations in Streamlit. The validation-selected model achieved a test RMSE of 0.9197 across the 49.34% of held-out ratings it could predict.
+Movie Recommendation System suggests unseen movies based on preferences expressed by similar MovieLens users. The project validates 100,836 ratings, explores catalog and viewer activity, evaluates a user-based collaborative filter against movie means, and serves recommendations in Streamlit. The validation-selected model achieved a test RMSE of 0.9197 across the 49.34% of held-out ratings it could predict.
 
 ### Introduction and objectives
 
-A large catalog makes it difficult to decide what to watch next. Movie Recommendation Engine ranks titles using historical ratings, supplies popularity-based suggestions without a user history, and exposes charts and evaluation results through a local app. The internship objectives span data acquisition, cleaning, exploratory analysis, collaborative filtering, results for multiple users, and reproducible reporting.
+A large catalog makes it difficult to decide what to watch next. Movie Recommendation System ranks titles using historical ratings, supplies popularity-based suggestions without a user history, and exposes charts and evaluation results through a local app. The internship objectives span data acquisition, cleaning, exploratory analysis, collaborative filtering, results for multiple users, and reproducible reporting.
 
 ### Dataset and preparation
 
